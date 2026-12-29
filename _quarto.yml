@@ -1,0 +1,22 @@
+project:
+  type: book
+  output-dir: _book
+
+book:
+  title: "3GPP RAN1 6G Study: Design and Trade-off Handbook"
+  subtitle: "Tracking 3GPP Rel-20 / Rel-21"
+  author: "Dick Carrillo Melgarejo"
+  date: today
+  chapters:
+    - index.qmd
+    - ch1-intro.qmd
+    - ch2-ran1-updates.qmd
+    - errata-changelog.qmd
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+  pdf:
+    documentclass: scrbook
+    papersize: a4 # Or 'letter' / custom print trim size
