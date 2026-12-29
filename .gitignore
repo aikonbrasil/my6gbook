@@ -1,3 +1,4 @@
 /.quarto/
 **/*.quarto_ipynb
 /_book/3GPP-RAN1-6G-Study--Design-and-Trade-off-Handbook.pdf
+/_book/*
