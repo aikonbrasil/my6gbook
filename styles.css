@@ -1,0 +1,11 @@
+/* Custom RAN1 Meeting Update Box */
+div.callout-note.ran1-update {
+  border-left-color: #005596; /* 3GPP-style blue */
+  background-color: #f0f6fc;
+}
+
+/* Custom TR Errata Box */
+div.callout-warning.tr-errata {
+  border-left-color: #d9534f; /* Alert red */
+  background-color: #fdf3f2;
+}

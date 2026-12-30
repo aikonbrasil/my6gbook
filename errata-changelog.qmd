@@ -3,3 +3,25 @@
 This is a book created from markdown and executable code.
 
 See @knuth84 for additional discussion of literate programming.
+
+
+
+::: {.callout-note title="RAN1#118 Update (TR 38.901 v18.1.0)"}
+Following agreements at RAN1#118, the baseline channel modeling assumptions for upper mid-band (FR3) were updated to include near-field phase curvature effects.
+:::
+
+::: {.callout-warning title="Errata: Rel-20 Freeze"}
+In earlier drafts of this section, the subcarrier spacing scaling factor $\mu$ omitted the 480 kHz option. This has been corrected to align with TS 38.211.
+:::
+
+::: {.content-visible when-format="html"}
+::: {.callout-note .ran1-update title="RAN1#119 Working Assumption"}
+This section reflects ongoing RAN1#119 discussions and may change prior to the Rel-20 ASN.1 freeze.
+:::
+:::
+
+::: {.callout-note collapse="true" title="Historical Changes: RAN1#115 – RAN1#118"}
+* **RAN1#115:** Initial study item scope agreed.
+* **RAN1#116:** Evaluation methodology finalized in TR 38.855.
+* **RAN1#118:** Baseline parameters frozen.
+:::

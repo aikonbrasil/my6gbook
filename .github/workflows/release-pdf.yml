@@ -1,0 +1,36 @@
+on:
+  release:
+    types: [published]
+
+name: Build Checkpoint PDF & Attach to Release
+
+jobs:
+  build-pdf:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write # Required to upload the PDF to the GitHub Release
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          tinytex: true # Installs TinyTeX on the runner to compile LaTeX PDFs
+
+      - name: Install extra LaTeX packages
+        run: tlmgr install tcolorbox pgf siunitx booktabs
+
+      - name: Render Book to PDF
+        run: quarto render --to pdf
+
+      - name: Rename PDF with Release Tag
+        run: |
+          mv _book/*.pdf ./3GPP-Living-Edition-${{ github.ref_name }}.pdf
+
+      - name: Attach PDF to GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: ./3GPP-Living-Edition-${{ github.ref_name }}.pdf
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

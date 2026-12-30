@@ -16,7 +16,9 @@ book:
 format:
   html:
     theme: cosmo
+    css: styles.css
     toc: true
   pdf:
     documentclass: scrbook
+    include-in-header: preamble.tex
     papersize: a4 # Or 'letter' / custom print trim size
