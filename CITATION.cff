@@ -27,5 +27,5 @@ identifiers:
     description: "Zenodo Concept DOI for all frozen Release checkpoints"
 
 # Update these two fields when you tag a major checkpoint (e.g., Rel-20 Freeze)
-version: "20.0.0-Rel20-Pre-beta.1"
+version: "v20.0.0-Rel20-Pre-beta.1"
 date-released: "2026-12-30"
