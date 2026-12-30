@@ -4,13 +4,13 @@ type: book
 title: "3GPP RAN1 6G Study: Design and Trade-off Handbook"
 abstract: "An open-access living technical reference covering 3GPP RAN1 physical layer specifications, updated iteratively with meeting agreements and TR/TS version errata."
 authors:
-  - family-names: "Last Name"
-    given-names: "First Name"
-    orcid: "https://orcid.org"
-    affiliation: "Your Organization or University"
+  - family-names: "Carrillo Melgarejo"
+    given-names: "Dick"
+    orcid: "https://orcid.org/0000-0001-7290-5755"
+    affiliation: "LUT University"
 license: CC-BY-4.0
-url: "https://github.io"
-repository-code: "https://github.com"
+url: "https://aikonbrasil.github.io/my6gbook/"
+repository-code: "https://github.com/aikonbrasil/my6gbook"
 keywords:
   - "3GPP"
   - "RAN1"

@@ -2,6 +2,8 @@ project:
   type: book
   output-dir: _book
 
+bibliography: references.bib
+
 book:
   title: "3GPP RAN1 6G Study: Design and Trade-off Handbook"
   subtitle: "Tracking 3GPP Rel-20 / Rel-21"
