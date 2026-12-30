@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you reference this Living Edition or a frozen Release checkpoint in your work, please cite it using the metadata below."
-type: book
+type: software
 title: "3GPP RAN1 6G Study: Design and Trade-off Handbook"
 abstract: "An open-access living technical reference covering 3GPP RAN1 physical layer specifications, updated iteratively with meeting agreements and TR/TS version errata."
 authors:
