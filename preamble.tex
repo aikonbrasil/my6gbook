@@ -16,3 +16,46 @@
   title={#1},
   breakable
 }
+
+% Prevent orphan and widow lines in print
+\clubpenalty=10000
+\widowpenalty=10000
+
+% Clean running headers showing Chapter on left pages, Section on right pages
+\usepackage[headsepline]{scrlayer-scrpage}
+\clearpairofpagestyles
+\lehead{\pagemark}
+\rehead{\leftmark}
+\lohead{\rightmark}
+\rohead{\pagemark}
+
+% Keep tables and figures from floating too far from their text
+\usepackage{float}
+\floatplacement{figure}{H}
+\floatplacement{table}{H}
+
+% Automatically style tables with cleaner spacing and slightly smaller print font
+\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\footnotesize\setlength{\tabcolsep}{4pt}}
+\AtBeginEnvironment{tabular}{\footnotesize\setlength{\tabcolsep}{4pt}}
+
+% Make code/ASN.1 blocks crisp and compact for 7x10 print
+\usepackage{fvextra}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{
+  breaklines,
+  breakanywhere,
+  fontsize=\fontsize{8}{9.5}\selectfont,
+  commandchars=\\\{\}
+}
+
+% Allow line breaks inside inline `monospace` terms
+\renewcommand{\texttt}[1]{%
+  \begingroup
+  \ttfamily
+  \begingroup\lccode`~=`-\lowercase{\endgroup\def~}{-\allowbreak}%
+  \begingroup\lccode`~=`_\lowercase{\endgroup\def~}{_\allowbreak}%
+  \catcode`-=\active
+  \catcode`_=\active
+  \scantokens{#1\noexpand}%
+  \endgroup
+}

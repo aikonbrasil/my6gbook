@@ -3,3 +3,26 @@
 This is a book created from markdown and executable code.
 
 See @knuth84 for additional discussion of literate programming.
+
+
+
+| Parameter / IE | Range / Values | Reference | Description |
+| :--- | :--- | :--- | :--- |
+| `subcarrierSpacing` | `kHz15`, `kHz30`, `kHz60`, `kHz120` | TS 38.331 | Defines the numerology $\mu$ used for the BWP configuration. |
+| `dmrs-AdditionalPosition` | `pos0`, `pos1`, `pos2`, `pos3` | TS 38.211 | Position of additional DM-RS in time domain for high-speed scenarios. |
+
+: Physical Layer Configuration Parameters {#tbl-phy-params tbl-colwidths="[28,22,15,35]"}
+
+
+
+
+
+::: {.landscape}
+
+| MCS Index | Modulation Order $Q_m$ | Target Code Rate $R \times 1024$ | Spectral Efficiency | ... |
+| :--- | :--- | :--- | :--- | :--- |
+| 0 | 2 | 120 | 0.2344 | ... |
+
+: 5G NR 256-QAM MCS Index Table (TS 38.214 Table 5.1.3.1-2) {#tbl-mcs}
+
+:::

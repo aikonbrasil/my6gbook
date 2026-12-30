@@ -2,24 +2,45 @@ on:
   release:
     types: [published]
 
-name: Build Checkpoint PDF & Attach to Release
+name: Bump Citation, Build PDF & Attach to Release
 
 jobs:
   build-pdf:
     runs-on: ubuntu-latest
     permissions:
-      contents: write # Required to upload the PDF to the GitHub Release
+      contents: write # Needed to push updated CITATION.cff and attach PDF
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          ref: main # Checks out main branch so we can commit the updated CITATION.cff
+
+      - name: Update CITATION.cff version and date
+        run: |
+          RELEASE_VERSION="${{ github.ref_name }}"
+          RELEASE_DATE=$(date +'%Y-%m-%d')
+          
+          # Strip leading 'v' if present (e.g., v20.0.0 -> 20.0.0)
+          CLEAN_VERSION="${RELEASE_VERSION#v}"
+          
+          sed -i "s/^version:.*/version: \"$CLEAN_VERSION\"/" CITATION.cff
+          sed -i "s/^date-released:.*/date-released: \"$RELEASE_DATE\"/" CITATION.cff
+
+      - name: Commit updated CITATION.cff to main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
+          git add CITATION.cff
+          git commit -m "chore: bump CITATION.cff to ${{ github.ref_name }} [skip ci]" || exit 0
+          git push origin main
 
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
         with:
-          tinytex: true # Installs TinyTeX on the runner to compile LaTeX PDFs
+          tinytex: true
 
       - name: Install extra LaTeX packages
-        run: tlmgr install tcolorbox pgf siunitx booktabs
+        run: tlmgr install tcolorbox pgf siunitx booktabs libertinus-fonts
 
       - name: Render Book to PDF
         run: quarto render --to pdf

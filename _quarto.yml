@@ -20,5 +20,39 @@ format:
     toc: true
   pdf:
     documentclass: scrbook
+    classoption:
+      - twoside           # Enables alternating left/right pages for print
+      - open=right        # Starts every new chapter on a right-hand (recto) page
+      - numbers=noenddot  # Clean section numbering (e.g., "2.1" instead of "2.1.")
+    
+    # Trim Size & Binding Margins (Example: 7" x 10" Technical Book)
+    geometry:
+      - paperwidth=7in
+      - paperheight=10in
+      - inner=0.9in       # Extra space on the spine side for binding
+      - outer=0.75in      # Outer edge margin
+      - top=0.85in
+      - bottom=0.85in
+      - bindingoffset=0.15in # Additional gutter allowance for thick books (300+ pages)
+    
+    # Typography & Font Settings
+    fontsize: 10pt        # 10pt or 10.5pt is standard for 7x10 technical books
+    linestretch: 1.15     # Comfortable line spacing for dense technical text
+    mainfont: "Libertinus Serif"
+    sansfont: "Libertinus Sans"
+    monofont: "DejaVu Sans Mono"
+    mathfont: "Libertinus Math"
+    
+    # Microtypography & Layout Polish
+    microtype: true       # Improves word spacing and reduces awkward hyphenation
+    colorlinks: false     # Prints links in black ink so text doesn't look faded in B&W print
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    lof: true             # Optional: List of Figures
+    lot: true             # Optional: List of Tables
+    code-overflow: wrap
     include-in-header: preamble.tex
-    papersize: a4 # Or 'letter' / custom print trim size
+    #papersize: a4 # Or 'letter' / custom print trim size
+
+

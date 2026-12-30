@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you reference this Living Edition or a frozen Release checkpoint in your work, please cite it using the metadata below."
+type: book
+title: "3GPP RAN1 6G Study: Design and Trade-off Handbook"
+abstract: "An open-access living technical reference covering 3GPP RAN1 physical layer specifications, updated iteratively with meeting agreements and TR/TS version errata."
+authors:
+  - family-names: "Last Name"
+    given-names: "First Name"
+    orcid: "https://orcid.org"
+    affiliation: "Your Organization or University"
+license: CC-BY-4.0
+url: "https://github.io"
+repository-code: "https://github.com"
+keywords:
+  - "3GPP"
+  - "RAN1"
+  - "5G-Advanced"
+  - "6G"
+  - "Release 20"
+  - "Release 21"
+  - "Living Edition"
+
+# Point this to your Zenodo Concept DOI (which always resolves to your latest Release checkpoint)
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25772849"
+    description: "Zenodo Concept DOI for all frozen Release checkpoints"
+
+# Update these two fields when you tag a major checkpoint (e.g., Rel-20 Freeze)
+version: "20.0.0-Rel20-Pre-beta.1"
+date-released: "2026-12-30"

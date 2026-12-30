@@ -1,0 +1,35 @@
+{
+  "title": "3GPP RAN1 6G Study: Design and Trade-off Handbook",
+  "upload_type": "publication",
+  "publication_type": "book",
+  "description": "An open-access living technical reference covering 3GPP RAN1 physical layer specifications, updated iteratively with meeting agreements and TR/TS version errata.",
+  "creators": [
+    {
+      "name": "Carrillo Melgarejo, Dick",
+      "affiliation": "LUT University",
+      "orcid": "0000-0001-7290-5755"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "3GPP",
+    "RAN1",
+    "5G-Advanced",
+    "6G",
+    "Release 20",
+    "Release 21",
+    "Wireless Communications",
+    "Living Edition"
+  ],
+  "language": "eng",
+  "notes": "This frozen snapshot corresponds to a specific 3GPP Release checkpoint. For the continuously updated web edition and latest RAN1 errata, visit https://github.io.",
+  "related_identifiers": [
+    {
+      "identifier": "https://aikonbrasil.github.io/my6gbook/",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "publication-book"
+    }
+  ]
+}
